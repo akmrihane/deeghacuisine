@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deegha - Cuisine Indienne Traditionnelle</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Fichier CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Barre de Navigation Fixe -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#accueil" class="logo">Deegha</a>
+            <nav class="nav-links">
+                <a href="#accueil">Accueil</a>
+                <a href="#menu">Menu</a>
+                <a href="#click-collect" class="nav-cta">Click & Collect</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Section Accueil (Hero) -->
+    <section id="accueil" class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-text">
+                <span class="sub-title">Cuisine Indienne Traditionnelle</span>
+                <h1>Deegha</h1>
+                <p class="hero-description">
+                    Découvrez des recettes authentiques préparées avec passion, mariant la douceur des épices et la fraîcheur des produits pour une expérience unique à emporter.
+                </p>
+                
+                <!-- Infos rapides -->
+                <div class="quick-info">
+                    <div class="info-item">
+                        <strong>Adresse :</strong>
+                        <span>26 Rue Sambre Et Meuse, 75010 Paris</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Horaires :</strong>
+                        <span>Lun - Jeu : 12h - 14h30 | 18h30 - 22h30</span>
+                        <span>Ven - Sam - Dim : 18h30 - 22h30</span>
+                    </div>
+                </div>
+                
+                <a href="#menu" class="btn btn-secondary">Découvrir la carte</a>
+            </div>
+            <div class="hero-image">
+                <!-- Image d'illustration moderne (Unsplash) -->
+                <img src="image/unnamed-9.jpg" alt="Plat traditionnel indien de poulet tikka masala et riz basmati">
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Menu -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Notre Carte Express</h2>
+                <p>Formules savoureuses accompagnées de riz basmati, naan au fromage et boisson.</p>
+            </div>
+
+            <!-- DEBUT DU MENU -->
+            <div class="menu-grid">
+
+                <!-- Catégorie 1 -->
+                <div class="menu-category">
+                    <h3 class="category-title">Plats + Naan Fromage + Boisson</h3>
+                    <p class="category-subtitle">Plats servis avec riz basmati</p>
+                    
+                    <div class="menu-items-list">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <span class="item-name">Tikka Masala</span>
+                                <span class="item-price">14 €</span>
+                            </div>
+                            <p class="item-description">Désossés de poulet grillés cuits avec une sauce aux tomates, poivrons et épices indiennes.</p>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <span class="item-name">Butter Chicken</span>
+                                <span class="item-price">14 €</span>
+                            </div>
+                            <p class="item-description">Blancs de poulet grillés et marinés aux épices cuits dans une sauce au beurre, crème fraîche et tomate.</p>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <span class="item-name">Poulet Shahi Korma</span>
+                                <span class="item-price">14 €</span>
+                            </div>
+                            <p class="item-description">Blancs de poulet grillés cuits avec une sauce aux tomates, poivrons et épices indiennes.</p>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <span class="item-name">Mixed Vegetables</span>
+                                <span class="item-price">13 €</span>
+                            </div>
+                            <p class="item-description">Curry de légumes de saison aux épices douces.</p>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <span class="item-name">Palak Paneer</span>
+                                <span class="item-price">13 €</span>
+                            </div>
+                            <p class="item-description">Curry d'épinards au fromage indien maison et crème fraîche.</p>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <span class="item-name">Vegetable Shahi Korma</span>
+                                <span class="item-price">13 €</span>
+                            </div>
+                            <p class="item-description">Légumes aux épices, crème fraîche, amandes et noix de cajou.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Catégorie 2 -->
+                <div class="menu-category">
+                    <h3 class="category-title">Grillades + Naan Fromage + Boisson</h3>
+                    <p class="category-subtitle">Grillades délicatement épicées</p>
+                    
+                    <div class="menu-items-list">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <span class="item-name">Poulet Tikka</span>
+                                <span class="item-price">14 €</span>
+                            </div>
+                            <p class="item-description">Désossés de poulet marinés aux épices toute une nuit et grillés au four traditionnel.</p>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <span class="item-name">Grill Mixed</span>
+                                <span class="item-price">14 €</span>
+                            </div>
+                            <p class="item-description">Assortiment gourmand de poulet tikka et de kebab savoureux.</p>
+                        </div>
+                    </div>
+
+                    <!-- Catégorie 3 (Végétarien) -->
+                    <h3 class="category-title" style="margin-top: 3rem;">Plats Végétariens + Naan Fromage + Boisson</h3>
+                    <p class="category-subtitle">Options végétariennes</p>
+                    
+                    <div class="menu-items-list">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <span class="item-name">Vegetable Shahi Korma</span>
+                                <span class="item-price">13 €</span>
+                            </div>
+                            <p class="item-description">Légumes parfumés aux épices, crème fraîche, amandes et noix de cajou.</p>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <span class="item-name">Palak Paneer</span>
+                                <span class="item-price">13 €</span>
+                            </div>
+                            <p class="item-description">Curry d'épinards au fromage indien maison et crème fraîche.</p>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <span class="item-name">Mixed Vegetables</span>
+                                <span class="item-price">13 €</span>
+                            </div>
+                            <p class="item-description">Curry de légumes</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <!-- FIN DU MENU -->
+
+        </div>
+    </section>
+
+    <!-- Section Click & Collect -->
+    <section id="click-collect" class="order-section">
+        <div class="container order-container">
+            <h2>Commandez en Click & Collect</h2>
+            <p>Gagnez du temps en commandant vos plats préférés en ligne. Votre commande sera préparée avec soin et prête à être récupérée à l'heure de votre choix.</p>
+            <!-- Remplacez l'attribut href ci-dessous par votre lien Click & Collect réel -->
+            <a href="https://votre-lien-click-and-collect.com" target="_blank" class="btn btn-primary">Passer commande en ligne</a>
+        </div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <span class="footer-logo">Deegha</span>
+                <p>Cuisine indienne traditionnelle à emporter.</p>
+            </div>
+            <div class="footer-contact">
+                <p><strong>Adresse :</strong> 26 Rue Sambre Et Meuse, 75010 Paris</p>
+                <p><strong>Téléphone :</strong> 06 17 12 98 52 </p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Deegha Cuisine Indienne. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
